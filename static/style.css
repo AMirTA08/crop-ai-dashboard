@@ -1,0 +1,103 @@
+/* Fonts & Background */
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to right, #43cea2, #185a9d);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    max-inline-size: 500px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* Header */
+header h1 {
+    margin-block-end: 5px;
+}
+
+header p {
+    color: #f0f0f0;
+    font-size: 0.9em;
+    margin-block-end: 30px;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-block-end: 20px;
+}
+
+.tab-btn {
+    background: rgba(255,255,255,0.2);
+    border: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 10px 10px 0 0;
+    transition: 0.3s;
+}
+
+.tab-btn.active {
+    background: #fff;
+    color: #185a9d;
+}
+
+/* Form Cards */
+.form-card {
+    display: none;
+    background: rgba(255,255,255,0.1);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.active-card {
+    display: block;
+}
+
+/* Form Inputs */
+.form-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input, select {
+    inline-size: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin: 5px 0;
+}
+
+/* Buttons */
+button.btn {
+    background: #ff7e5f;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    inline-size: 100%;
+    transition: 0.3s;
+}
+
+button.btn:hover {
+    background: #feb47b;
+}
+
+/* Result Styling */
+.result {
+    margin-block-start: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #ffeb3b;
+}
